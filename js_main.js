@@ -1,4 +1,4 @@
-const API_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
+const API_URL = "https://script.google.com/macros/s/AKfycbzoMgTwrBtd6WyKI1r7tYn7A_Ga7TQw5nL_ZLVE8a8qgdRZ0EL0KP8wdyiVi_Ay8b2B/exec";
 
 document.addEventListener("DOMContentLoaded", () => {
     fetchProducts();
